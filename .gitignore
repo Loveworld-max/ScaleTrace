@@ -1,0 +1,11 @@
+__pycache__/
+*.pt
+*.pth
+*.npz
+*.csv
+.env*
+.venv/
+utils/
+runs/
+data/
+.ruff_cache/
